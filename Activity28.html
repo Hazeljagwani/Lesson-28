@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Website Part-1</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: cursive;
+
+            }
+            .topnav{
+                overflow: hidden;
+                background-color: lightblue;
+
+            }
+            .topnav a{
+                float: left;
+                color: crimson;
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-size: 17px;
+
+            }
+            .topnav a:hover{
+                background-color: coral;
+                color: cornflowerblue;
+
+            }
+            .topnav a:active{
+                background-color: crimson;
+                color: darksalmon;
+
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contactme.html">Contact Me</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+
+        <body>
+            <section>
+                <img class="mySlides" src="ttracket.png" style="height: 300px;">
+                <img class="mySlides" src="tttable.png" style="height: 450px;">
+                <img class="mySlides" src="tt.png" style="height: 450px;">
+                
+            </section>
+            <script>
+                var myIndex = 0;
+                carousel();
+
+                function carousel() {
+                    var i;
+                    var x = document.getElementsByClassName("mySlides");
+                    for (i = 0; i < x.length; i++) {
+                        x[i].style.display = "none";
+                    }
+                    myIndex++;
+                    if (myIndex > x.length) { myIndex = 1 }
+                    x[myIndex - 1].style.display = "block";
+                    setTimeout(carousel, 3000);
+                }
+            </script>
+    </body>
+</html>
